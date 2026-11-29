@@ -22,6 +22,31 @@
     "version": "v2.3.0"
   },
   {
+    "changelog": "## What's Changed\n* Fix product refresh bug, add cross-platform tests, migrate to material_ui by @shockbytes in https://github.com/shop-prompter/flutter-sdk/pull/1\n* Add auto-release and catalog announcement workflows by @shockbytes in https://github.com/shop-prompter/flutter-sdk/pull/2\n\n## New Contributors\n* @shockbytes made their first contribution in https://github.com/shop-prompter/flutter-sdk/pull/1\n\n**Full Changelog**: https://github.com/shop-prompter/flutter-sdk/commits/v0.8.0",
+    "id": "flutter-sdk",
+    "integration": {
+      "api": "touch-points",
+      "capabilities": [],
+      "description": "The ShopPrompter® Flutter SDK adds the AI shopping assistant to Flutter apps on Android, iOS and Web as a ready-made chat widget.",
+      "docsUrl": "",
+      "id": "flutter",
+      "overview": "Add the `SpChat` widget to any page of your Flutter app and connect it to your shop with a small plugin class: it supplies the customer token from your backend, renders products with your own product widgets and handles navigation and cart operations.\n\nAnswers stream in as they are generated, with products, predefined prompts and image upload. The chat follows your app's theme, works with `material_ui` and with apps that still use `flutter/material`, and ships with English and German translations.",
+      "prerequisites": [
+        {
+          "title": "Flutter 3.47 or higher (Dart 3.13)"
+        },
+        {
+          "title": "An Android, iOS or Web app"
+        },
+        {
+          "title": "A backend endpoint that issues the ShopPrompter® customer token"
+        }
+      ]
+    },
+    "publishedAt": "2026-11-29T19:43:11Z",
+    "version": "v0.8.0"
+  },
+  {
     "changelog": "v2.3.0 release",
     "id": "js",
     "integration": {
