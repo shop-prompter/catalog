@@ -168,6 +168,62 @@
     "version": "v2.3.0"
   },
   {
+    "changelog": "## What's Changed\n* Feature parity with Pimcore and Spryker integrations by @shockbytes in https://github.com/shop-prompter/shopware-bundle/pull/1\n\n## New Contributors\n* @shockbytes made their first contribution in https://github.com/shop-prompter/shopware-bundle/pull/1\n\n**Full Changelog**: https://github.com/shop-prompter/shopware-bundle/commits/v0.0.1",
+    "id": "shopware-bundle",
+    "integration": {
+      "api": "control",
+      "capabilities": [
+        {
+          "enabled": true,
+          "extra": [
+            "fallback-skus"
+          ],
+          "key": "catalog-sync"
+        },
+        {
+          "enabled": true,
+          "key": "customer-sync"
+        },
+        {
+          "enabled": true,
+          "key": "content-api"
+        },
+        {
+          "enabled": true,
+          "key": "order-sync"
+        },
+        {
+          "enabled": true,
+          "key": "product-assets"
+        },
+        {
+          "enabled": false,
+          "key": "faqs-api"
+        }
+      ],
+      "category": "Backend",
+      "description": "Shopware 6 is an open commerce platform for B2C and B2B shops, with a Twig storefront, the headless Store API and Shopping Experiences for content.",
+      "displayName": "Shopware",
+      "docsUrl": null,
+      "id": "shopware",
+      "overview": "The Shopware integration keeps ShopPrompter® in sync with your Shopware shop: products and variants with prices, stock, images, SEO URLs, properties and all other fields, categories, selected Shopping Experience layouts, product files, customers and their orders. Changes are sent in real time through Shopware's message queue, including changes made by imports, and products are removed from ShopPrompter® when they are deleted or deactivated.\n\nIt also provides the storefront endpoints, Twig helpers and an optional widget the ShopPrompter® JS SDK needs, for the Twig storefront and the Store API.",
+      "prerequisites": [
+        {
+          "title": "Shopware 6.7 or higher"
+        },
+        {
+          "title": "PHP 8.2 or higher"
+        },
+        {
+          "title": "A running message queue worker for real-time updates"
+        }
+      ]
+    },
+    "publishedAt": "2026-11-29T14:57:40Z",
+    "repoUrl": "https://github.com/shop-prompter/shopware-bundle",
+    "version": "v0.0.1"
+  },
+  {
     "changelog": "**Full Changelog**: https://github.com/shop-prompter/spryker-bundle/compare/v0.0.1...v0.0.2",
     "id": "spryker-bundle",
     "integration": {
