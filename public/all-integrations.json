@@ -1,6 +1,6 @@
 [
   {
-    "changelog": "### Minor Changes\n\n- e824859: Add `@shop-prompter/angular`, an Angular component for the `<shop-prompter>` Web Component (Angular 19 or higher).\n\n  - Import the standalone `ShopPrompterComponent` and use `<shop-prompter>` in your templates. No `CUSTOM_ELEMENTS_SCHEMA` is needed.\n  - Typed inputs, passed to the element as DOM properties: `[apiConfig]`, `[chatPosition]`, `[theme]`, `[cart]` and the other options of the JavaScript SDK.\n  - Outputs: `(cartOperation)`, `(productClick)`, `(navigation)` and `(closed)`. With a `(productClick)` handler the built-in product link is skipped.\n  - A template reference (`#chat`) exposes `open()`, `close()`, `toggle()`, `isOpen` and `element`.\n  - `[dialogTrigger]` also accepts a template reference or an `ElementRef`.\n\n### Patch Changes\n\n- @shop-prompter/html@2.3.0",
+    "changelog": "### Patch Changes\n\n- Updated dependencies [daaa775]\n  - @shop-prompter/html@2.4.0",
     "id": "angular",
     "integration": {
       "api": "touch-points",
@@ -18,8 +18,8 @@
         }
       ]
     },
-    "publishedAt": "2026-11-12T16:23:19Z",
-    "version": "v2.3.0"
+    "publishedAt": "2026-12-18T11:30:45Z",
+    "version": "v2.4.0"
   },
   {
     "changelog": "## What's Changed\n* Fix product refresh bug, add cross-platform tests, migrate to material_ui by @shockbytes in https://github.com/shop-prompter/flutter-sdk/pull/1\n* Add auto-release and catalog announcement workflows by @shockbytes in https://github.com/shop-prompter/flutter-sdk/pull/2\n\n## New Contributors\n* @shockbytes made their first contribution in https://github.com/shop-prompter/flutter-sdk/pull/1\n\n**Full Changelog**: https://github.com/shop-prompter/flutter-sdk/commits/v0.8.0",
